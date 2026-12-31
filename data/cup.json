@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:31:57.007Z",
+  "updated": "2026-12-31T19:39:23.028Z",
   "title": "CDbException",
   "matches": [],
   "raw": "CDbException\n\nCDbConnection failed to open the DB connection."
